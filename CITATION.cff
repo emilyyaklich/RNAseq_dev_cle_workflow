@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below."
+title: "RNA-seq analysis workflow"
+type: software
+version: "1.0.0"
+license: "MIT"
+authors:
+  - family-names: "Yaklich"
+    given-names: "Emily L."
+repository-code: "https://github.com/emilyyaklich/RNAseq_dev_cle_workflow"
